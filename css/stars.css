@@ -1,0 +1,93 @@
+.bg-stars {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.bg-stars__star {
+  position: absolute;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.bg-stars__star--1 {
+  width: 4px;
+  height: 4px;
+  color: #3B82F6;
+  top: 14%;
+  left: 10%;
+  box-shadow: 0 0 8px 2px rgba(59, 130, 246, 0.35);
+  animation: starDrift1 22s ease-in-out infinite, starTwinkle 4s ease-in-out infinite;
+}
+
+.bg-stars__star--2 {
+  width: 3px;
+  height: 3px;
+  color: #10B981;
+  top: 32%;
+  right: 12%;
+  box-shadow: 0 0 6px 2px rgba(16, 185, 129, 0.3);
+  animation: starDrift2 26s ease-in-out infinite, starTwinkle 5s ease-in-out 1s infinite;
+}
+
+.bg-stars__star--3 {
+  width: 3px;
+  height: 3px;
+  color: #8B5CF6;
+  top: 58%;
+  left: 18%;
+  box-shadow: 0 0 6px 2px rgba(139, 92, 246, 0.3);
+  animation: starDrift3 20s ease-in-out infinite, starTwinkle 6s ease-in-out 2s infinite;
+}
+
+.bg-stars__star--4 {
+  width: 2px;
+  height: 2px;
+  color: #3B82F6;
+  top: 72%;
+  right: 20%;
+  box-shadow: 0 0 6px 2px rgba(59, 130, 246, 0.25);
+  animation: starDrift1 28s ease-in-out infinite, starTwinkle 4.5s ease-in-out 0.5s infinite;
+}
+
+.bg-stars__star--5 {
+  width: 3px;
+  height: 3px;
+  color: #10B981;
+  top: 22%;
+  left: 55%;
+  box-shadow: 0 0 6px 2px rgba(16, 185, 129, 0.3);
+  animation: starDrift2 24s ease-in-out infinite, starTwinkle 5.5s ease-in-out 3s infinite;
+}
+
+.bg-stars__star--6 {
+  width: 2px;
+  height: 2px;
+  color: #8B5CF6;
+  top: 82%;
+  left: 42%;
+  box-shadow: 0 0 5px 2px rgba(139, 92, 246, 0.25);
+  animation: starDrift3 25s ease-in-out infinite, starTwinkle 7s ease-in-out 4s infinite;
+}
+
+@keyframes starDrift1 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(40px, -25px); }
+}
+
+@keyframes starDrift2 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(-35px, 20px); }
+}
+
+@keyframes starDrift3 {
+  0%, 100% { transform: translate(0, 0); }
+  50% { transform: translate(25px, 30px); }
+}
+
+@keyframes starTwinkle {
+  0%, 100% { opacity: 0.15; }
+  50% { opacity: 0.5; }
+}

@@ -1,0 +1,106 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background: linear-gradient(135deg, #0F172A 0%, #1E293B 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: loaderFadeOut 0.6s ease-in 2.8s forwards;
+  pointer-events: auto;
+}
+
+.loader__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.loader__logo {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.loader__icon {
+  animation: loaderBounce 1.2s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+  filter: drop-shadow(0 4px 20px rgba(59, 130, 246, 0.4));
+}
+
+.loader__pulse {
+  position: absolute;
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  border: 2px solid rgba(59, 130, 246, 0.3);
+  animation: loaderPulse 1.6s ease-out infinite;
+}
+
+.loader__brand {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 1.5rem;
+  color: #F1F5F9;
+  letter-spacing: 0.04em;
+  opacity: 0;
+  animation: loaderTextIn 0.5s ease-out 0.4s forwards;
+}
+
+.loader__brand strong {
+  font-weight: 700;
+}
+
+.loader__bar {
+  width: 180px;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 3px;
+  overflow: hidden;
+  opacity: 0;
+  animation: loaderTextIn 0.3s ease-out 0.7s forwards;
+}
+
+.loader__bar-fill {
+  width: 0;
+  height: 100%;
+  background: linear-gradient(90deg, #3B82F6, #10B981);
+  border-radius: 3px;
+  animation: loaderProgress 2s cubic-bezier(0.4, 0, 0.2, 1) 0.8s forwards;
+}
+
+.loader__status {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.75rem;
+  color: #64748B;
+  letter-spacing: 0.06em;
+  opacity: 0;
+  animation: loaderTextIn 0.3s ease-out 0.9s forwards;
+}
+
+@keyframes loaderBounce {
+  0%, 100% { transform: translateY(0) scale(1); }
+  50% { transform: translateY(-8px) scale(1.05); }
+}
+
+@keyframes loaderPulse {
+  0% { transform: scale(0.8); opacity: 0.6; }
+  100% { transform: scale(1.8); opacity: 0; }
+}
+
+@keyframes loaderTextIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes loaderProgress {
+  0% { width: 0; }
+  60% { width: 70%; }
+  100% { width: 100%; }
+}
+
+@keyframes loaderFadeOut {
+  0% { opacity: 1; pointer-events: auto; }
+  99% { opacity: 0; pointer-events: none; }
+  100% { opacity: 0; pointer-events: none; visibility: hidden; }
+}

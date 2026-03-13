@@ -1,0 +1,33 @@
+<svg viewBox="0 0 800 320" preserveAspectRatio="xMidYMid meet" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#3B82F6" stop-opacity="0.01"/>
+    </linearGradient>
+  </defs>
+
+  <line x1="60" y1="20" x2="780" y2="20" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="60" y1="75" x2="780" y2="75" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="60" y1="130" x2="780" y2="130" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="60" y1="185" x2="780" y2="185" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="60" y1="240" x2="780" y2="240" stroke="#E2E8F0" stroke-width="1"/>
+  <line x1="60" y1="280" x2="780" y2="280" stroke="#E2E8F0" stroke-width="1"/>
+
+  <text x="50" y="24" text-anchor="end" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">250k</text>
+  <text x="50" y="79" text-anchor="end" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">200k</text>
+  <text x="50" y="134" text-anchor="end" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">150k</text>
+  <text x="50" y="189" text-anchor="end" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">100k</text>
+  <text x="50" y="244" text-anchor="end" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">50k</text>
+  <text x="50" y="284" text-anchor="end" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">0</text>
+
+  <text x="100" y="305" text-anchor="middle" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">1:00 PM</text>
+  <text x="244" y="305" text-anchor="middle" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">6:00 PM</text>
+  <text x="388" y="305" text-anchor="middle" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">11:00 PM</text>
+  <text x="532" y="305" text-anchor="middle" font-size="11" fill="#64748B" font-family="Inter, system-ui, sans-serif">4:00 AM</text>
+
+  <polygon points="100,192 140,186 180,180 220,185 260,178 300,175 330,170 350,165 370,158 388,30 406,155 420,175 440,185 470,192 510,198 550,195 590,198 640,200 680,202 720,208 760,215 760,280 100,280" fill="url(#areaGrad)"/>
+
+  <polyline points="100,192 140,186 180,180 220,185 260,178 300,175 330,170 350,165 370,158 388,30 406,155 420,175 440,185 470,192 510,198 550,195 590,198 640,200 680,202 720,208 760,215" fill="none" stroke="#3B82F6" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+
+  <polyline points="100,272 140,272 180,273 220,272 260,273 300,272 330,273 350,272 370,273 388,272 406,273 420,272 440,273 470,272 510,273 550,272 590,273 640,272 680,273 720,272 760,273" fill="none" stroke="#93C5FD" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>
